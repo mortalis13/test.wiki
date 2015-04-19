@@ -6,35 +6,35 @@
 [ [[ http://subtexteditor.com/images/subtext-icon-4.png | height = 80px ]] ](http://subtexteditor.com/) <br>   [Subtext Editor](http://subtexteditor.com/) |
 [ [[ http://ww1.prweb.com/prfiles/2012/05/18/9522833/PythonAnywhere_1280x237.png | height = 80px ]] ](http://www.pythonanywhere.com/) <br>   [PythonAnywhere](http://www.pythonanywhere.com/) |
 [ [[ https://neutron-drive.appspot.com/static/img/neutron_face_high.png | height = 80px ]] ](http://neutronide.com/) <br>   [Neutron IDE](http://neutronide.com/) |
-[ [[   | height = 80px ]] ](http://sharejs.org/hello-ace.html) <br>   [ShareJS](http://sharejs.org/hello-ace.html) |
+[ShareJS](http://sharejs.org/hello-ace.html) |
 [ [[ http://resources.qooxdoo.org/images/logo.gif | height = 80px ]] ](http://demo.qooxdoo.org/devel/playground/#) <br>   [Qooxdoo playground](http://demo.qooxdoo.org/devel/playground/#) |
 [ [[ http://www.praczone.info/images/praczone.png ]] ](http://www.praczone.com/editor) <br>   [pracZone](http://www.praczone.com/editor) |
 [ <img src="https://avatars0.githubusercontent.com/u/5820766?v=3&s=80"> ](http://jqmdesigner.appspot.com/) <br>   [JQM Designer](http://jqmdesigner.appspot.com/) |
 [ <img src="http://gravatar.com/avatar/021e207e86fe81a7d81c67ef1ff38a0c"> ](http://owncloud.org/) <br>   [ownCloud](http://owncloud.org/) |
 [ [[ https://s3.amazonaws.com/spark-website/spark.png | height = 80px ]] ](http://spark.io/build) <br>   [Spark Core](http://spark.io/build) |
-[ [[   | height = 80px ]] ](http://bakemycss.mypathforpython.appspot.com/) <br>   [BakeMyCss](http://bakemycss.mypathforpython.appspot.com/) |
-[ [[   | height = 80px ]] ](http://piascikj.github.io/imdone/) <br>   [iMDone](http://piascikj.github.io/imdone/) |
+[BakeMyCss](http://bakemycss.mypathforpython.appspot.com/) |
+[ [[  https://raw.githubusercontent.com/piascikj/imdone/master/docs/logo.png | height = 80px ]] ](http://piascikj.github.io/imdone/) <br>   [iMDone](http://piascikj.github.io/imdone/) |
 [ [[ http://colorsublime.com/img/ColorSublime_logo.png | height = 80px ]] ](http://colorsublime.com/) <br>   [ColorSublime](http://colorsublime.com/) |
 [ [[ http://www.siteleaf.com/images/logo.svg | height = 80px ]] ](http://www.siteleaf.com/) <br>   [Siteleaf](http://www.siteleaf.com/) |
-[ [[   | height = 80px ]] ](http://thlorenz.github.io/browserify-markdown-editor/) <br>   [browserify-markdown-editor](http://thlorenz.github.io/browserify-markdown-editor/) |
-[ [[ http://thlorenz.github.io/scriptie-talkie/images/code.png | height = 80px ]] ](http://thlorenz.github.io/scriptie-talkie/) <br>   [Scriptie-Talkie](http://thlorenz.github.io/scriptie-talkie/) |
-[ [[ http://ajaxorg.github.io/ace/ace/doc/site/images/wolf_3d_logo_trans.png | height = 80px ]] ](http://www.wolfcms.org/repository/133) <br>   [Wolf CMS](http://www.wolfcms.org/repository/133) |
-[ [[   | height = 80px ]] ](http://codechat.net/) <br>   [Codechat](http://codechat.net/) |
+[browserify-markdown-editor](http://thlorenz.github.io/browserify-markdown-editor/) |
+[Scriptie-Talkie](http://thlorenz.github.io/scriptie-talkie/) |
+[ [[ http://www.wolfcms.org/public/themes/wcms/images/wolfcms.gif | height = 80px ]] ](http://www.wolfcms.org/repository/133) <br>   [Wolf CMS](http://www.wolfcms.org/repository/133) |
+[Codechat](http://codechat.net/) |
 [ [[ http://ojjs.org/media/oj_logo_big.png | height = 80px ]] ](http://ojjs.org/index.html) <br>   [OJjs](http://ojjs.org/index.html) |
-[ [[   | height = 80px ]] ](http://www.corslit.com/new/melloWorld) <br>   [CorsLit](http://www.corslit.com/new/melloWorld) |
-[ [[   | height = 80px ]] ](http://napcatapp.tumblr.com/post/60598006734/version-1-3-is-released) <br>   [NapCat](http://napcatapp.tumblr.com/post/60598006734/version-1-3-is-released) |
-[ [[   | height = 80px ]] ](http://allong.es/try/) <br>   [Try allong.es](http://allong.es/try/) |
+[CorsLit](http://www.corslit.com/new/melloWorld) |
+[ [[ http://38.media.tumblr.com/avatar_80b39326110f_128.png | height = 80px ]] ](http://napcatapp.tumblr.com/post/60598006734/version-1-3-is-released) <br>   [NapCat](http://napcatapp.tumblr.com/post/60598006734/version-1-3-is-released) |
+[Try allong.es](http://allong.es/try/) |
 [ [[ http://www.ogeditor.com/images/logo.png | height = 80px ]] ](http://www.ogeditor.com/index.aspx) <br>   [ogEditor](http://www.ogeditor.com/index.aspx) |
 [ [[ http://s7.postimg.org/tbw9lfcvb/cloudcmd.png | height = 80px ]] ](http://cloudcmd.io/) <br>   [Cloud Commander](http://cloudcmd.io/) |
-[ [[   | height = 80px ]] ](http://instaedu.com/lesson-demo/) <br>   [InstaEDU](http://instaedu.com/lesson-demo/) |
-[ [[   | height = 80px ]] ](https://github.com/websiteduck/Run-PHP-Code) <br>   [RunPHPCode](https://github.com/websiteduck/Run-PHP-Code) |
+[InstaEDU](http://instaedu.com/lesson-demo/) |
+[RunPHPCode](https://github.com/websiteduck/Run-PHP-Code) |
 [ [[ http://jdoodle.com/static/images/jdoodle.png | height = 80px ]] ](http://jdoodle.com/) <br>   [JDoodle](http://jdoodle.com/) |
 [ [[ https://raw.github.com/Gisto/Gisto/master/app/icon.png | height = 80px ]] ](http://www.gistoapp.com/) <br>   [Gisto](http://www.gistoapp.com/) |
-[ [[   | height = 80px ]] ](http://www.andromeda-project.org/index.php) <br>   [Andromeda](http://www.andromeda-project.org/index.php) |
-[ [[   | height = 80px ]] ](http://sourcetalk.net/) <br>   [SourceTalk](http://sourcetalk.net/) |
+[ [[ http://www.andromeda-project.org/appclib/logo.png ]] ](http://www.andromeda-project.org/index.php) <br>   [Andromeda](http://www.andromeda-project.org/index.php) |
+[ [[ http://sourcetalk.net//images/logo-a49e4712.png | height = 80px ]] ](http://sourcetalk.net/) <br>   [SourceTalk](http://sourcetalk.net/) |
 [ [[ http://iknode.com/iknode_symbol.png | height = 80px ]] ](http://iknode.com/) <br>   [iKnode](http://iknode.com/) |
 [ [[ http://www.stickygit.com/img/logo1.png | height = 80px ]] ](http://www.stickygit.com/) <br>   [StickyGit](http://www.stickygit.com/) |
-[ [[ http://www.compileonline.com/images/col.png | height = 80px ]] ](http://compileonline.com/) <br>   [compileonline](http://compileonline.com/) |
+[ [[ http://www.compileonline.com/images/col.png ]] ](http://compileonline.com/) <br>   [compileonline](http://compileonline.com/) |
 [ [[   | height = 80px ]] ](http://codassium.com/) <br>   [(codassium);](http://codassium.com/) |
 [ [[   | height = 80px ]] ](http://www.realoj.com/) <br>   [RealOJ](http://www.realoj.com/) |
 [ [[   | height = 80px ]] ](http://madeye.io/) <br>   [MadEye](http://madeye.io/) |
