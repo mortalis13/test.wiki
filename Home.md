@@ -1,5 +1,5 @@
-              |   
-:-------------------------|
+     |   
+:----|
 [ [[ http://fnboard.herokuapp.com/logo.png | height = 80px ]] ](http://fnboard.herokuapp.com) |  
   [Pixeladed](http://fnboard.herokuapp.com) |
 |
