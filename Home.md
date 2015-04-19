@@ -4,7 +4,7 @@
 [ [[ http://gpupowered.org/sites/default/files/favicon.png | height = 80px ]] ](http://www.gpupowered.org/sand2/launch2/#) <br>   [GPUPowered](http://www.gpupowered.org/sand2/launch2/#) |
 [ [[ http://climbi.com/static/img/logo.png | height = 80px ]] ](http://climbi.com/) <br>   [Climbi](http://climbi.com/) |
 [ [[ http://subtexteditor.com/images/subtext-icon-4.png | height = 80px ]] ](http://subtexteditor.com/) <br>   [Subtext Editor](http://subtexteditor.com/) |
-[ [[ https://www.pythonanywhere.com/static/anywhere/images/logo-234x35.png ]] ](http://www.pythonanywhere.com/) <br>   [PythonAnywhere](http://www.pythonanywhere.com/) |
+[ [[ http://ww1.prweb.com/prfiles/2012/05/18/9522833/PythonAnywhere_1280x237.png | height = 80px ]] ](http://www.pythonanywhere.com/) <br>   [PythonAnywhere](http://www.pythonanywhere.com/) |
 [ [[ https://neutron-drive.appspot.com/static/img/neutron_face_high.png | height = 80px ]] ](http://neutronide.com/) <br>   [Neutron IDE](http://neutronide.com/) |
 [ [[   | height = 80px ]] ](http://sharejs.org/hello-ace.html) <br>   [ShareJS](http://sharejs.org/hello-ace.html) |
 [ [[ http://resources.qooxdoo.org/images/logo.gif | height = 80px ]] ](http://demo.qooxdoo.org/devel/playground/#) <br>   [Qooxdoo playground](http://demo.qooxdoo.org/devel/playground/#) |
