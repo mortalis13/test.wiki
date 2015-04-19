@@ -4,7 +4,7 @@ ACE Editor Users |
 [ [[ http://gpupowered.org/sites/default/files/favicon.png | height = 80px ]] ](http://www.gpupowered.org/sand2/launch2/#) <br>   [GPUPowered](http://www.gpupowered.org/sand2/launch2/#) |
 [ [[ http://climbi.com/static/img/logo.png | height = 80px ]] ](http://climbi.com/) <br>   [Climbi](http://climbi.com/) |
 [ [[ http://subtexteditor.com/images/subtext-icon-4.png | height = 80px ]] ](http://subtexteditor.com/) <br>   [Subtext Editor](http://subtexteditor.com/) |
-[ [[ http://ww1.prweb.com/prfiles/2012/05/18/9522833/PythonAnywhere_1280x237.png | height = 80px ]] ](http://www.pythonanywhere.com/) <br>   [PythonAnywhere](http://www.pythonanywhere.com/) |
+[ [[ http://ww1.prweb.com/prfiles/2012/05/18/9522833/PythonAnywhere_1280x237.png | height = 60px ]] ](http://www.pythonanywhere.com/) <br>   [PythonAnywhere](http://www.pythonanywhere.com/) |
 [ [[ https://neutron-drive.appspot.com/static/img/neutron_face_high.png | height = 80px ]] ](http://neutronide.com/) <br>   [Neutron IDE](http://neutronide.com/) |
 [ShareJS](http://sharejs.org/hello-ace.html) |
 [ [[ http://resources.qooxdoo.org/images/logo.gif | height = 80px ]] ](http://demo.qooxdoo.org/devel/playground/#) <br>   [Qooxdoo playground](http://demo.qooxdoo.org/devel/playground/#) |
@@ -20,11 +20,11 @@ ACE Editor Users |
 [Scriptie-Talkie](http://thlorenz.github.io/scriptie-talkie/) |
 [ [[ http://www.wolfcms.org/public/themes/wcms/images/wolfcms.gif | height = 80px ]] ](http://www.wolfcms.org/repository/133) <br>   [Wolf CMS](http://www.wolfcms.org/repository/133) |
 [Codechat](http://codechat.net/) |
-[ [[ http://ojjs.org/media/oj_logo_big.png | height = 80px ]] ](http://ojjs.org/index.html) <br>   [OJjs](http://ojjs.org/index.html) |
+[ [[ http://ojjs.org/media/oj_logo_big.png ]] ](http://ojjs.org/index.html) <br>   [OJjs](http://ojjs.org/index.html) |
 [CorsLit](http://www.corslit.com/new/melloWorld) |
 [ [[ http://38.media.tumblr.com/avatar_80b39326110f_128.png | height = 80px ]] ](http://napcatapp.tumblr.com/post/60598006734/version-1-3-is-released) <br>   [NapCat](http://napcatapp.tumblr.com/post/60598006734/version-1-3-is-released) |
 [Try allong.es](http://allong.es/try/) |
-[ [[ http://www.ogeditor.com/images/logo.png | height = 80px ]] ](http://www.ogeditor.com/index.aspx) <br>   [ogEditor](http://www.ogeditor.com/index.aspx) |
+[ [[ http://www.ogeditor.com/images/logo.png ]] ](http://www.ogeditor.com/index.aspx) <br>   [ogEditor](http://www.ogeditor.com/index.aspx) |
 [ [[ http://s7.postimg.org/tbw9lfcvb/cloudcmd.png | height = 80px ]] ](http://cloudcmd.io/) <br>   [Cloud Commander](http://cloudcmd.io/) |
 [InstaEDU](http://instaedu.com/lesson-demo/) |
 [RunPHPCode](https://github.com/websiteduck/Run-PHP-Code) |
