@@ -1,6 +1,6 @@
      |   
 :----|
-[ [[ http://fnboard.herokuapp.com/logo.png | height = 80px ]] ](http://fnboard.herokuapp.com) |  
+[[ http://fnboard.herokuapp.com/logo.png | height = 80px ]] |  
   [Pixeladed](http://fnboard.herokuapp.com) |
 |
 [ [[ http://gpupowered.org/sites/default/files/favicon.png | height = 80px ]] ](http://www.gpupowered.org/sand2/launch2/#) |  
