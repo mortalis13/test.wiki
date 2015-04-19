@@ -1,4 +1,4 @@
- Users |   
+ACE Editor Users |   
 :------|
 [ [[ http://fnboard.herokuapp.com/logo.png | height = 80px ]] ](http://fnboard.herokuapp.com) <br>  [Pixeladed](http://fnboard.herokuapp.com) |
 [ [[ http://gpupowered.org/sites/default/files/favicon.png | height = 80px ]] ](http://www.gpupowered.org/sand2/launch2/#) <br>   [GPUPowered](http://www.gpupowered.org/sand2/launch2/#) |
@@ -13,7 +13,7 @@
 [ <img src="http://gravatar.com/avatar/021e207e86fe81a7d81c67ef1ff38a0c"> ](http://owncloud.org/) <br>   [ownCloud](http://owncloud.org/) |
 [ [[ https://s3.amazonaws.com/spark-website/spark.png | height = 80px ]] ](http://spark.io/build) <br>   [Spark Core](http://spark.io/build) |
 [BakeMyCss](http://bakemycss.mypathforpython.appspot.com/) |
-[ [[  https://raw.githubusercontent.com/piascikj/imdone/master/docs/logo.png | height = 80px ]] ](http://piascikj.github.io/imdone/) <br>   [iMDone](http://piascikj.github.io/imdone/) |
+[ [[ https://raw.githubusercontent.com/piascikj/imdone/master/docs/logo.png | height = 80px ]] ](http://piascikj.github.io/imdone/) <br>   [iMDone](http://piascikj.github.io/imdone/) |
 [ [[ http://colorsublime.com/img/ColorSublime_logo.png | height = 80px ]] ](http://colorsublime.com/) <br>   [ColorSublime](http://colorsublime.com/) |
 [ [[ http://www.siteleaf.com/images/logo.svg | height = 80px ]] ](http://www.siteleaf.com/) <br>   [Siteleaf](http://www.siteleaf.com/) |
 [browserify-markdown-editor](http://thlorenz.github.io/browserify-markdown-editor/) |
@@ -34,33 +34,33 @@
 [ [[ http://sourcetalk.net//images/logo-a49e4712.png | height = 80px ]] ](http://sourcetalk.net/) <br>   [SourceTalk](http://sourcetalk.net/) |
 [ [[ http://iknode.com/iknode_symbol.png | height = 80px ]] ](http://iknode.com/) <br>   [iKnode](http://iknode.com/) |
 [ [[ http://www.stickygit.com/img/logo1.png | height = 80px ]] ](http://www.stickygit.com/) <br>   [StickyGit](http://www.stickygit.com/) |
-[ [[ http://www.compileonline.com/images/col.png ]] ](http://compileonline.com/) <br>   [compileonline](http://compileonline.com/) |
-[ [[   | height = 80px ]] ](http://codassium.com/) <br>   [(codassium);](http://codassium.com/) |
-[ [[   | height = 80px ]] ](http://www.realoj.com/) <br>   [RealOJ](http://www.realoj.com/) |
-[ [[   | height = 80px ]] ](http://madeye.io/) <br>   [MadEye](http://madeye.io/) |
-[ [[   | height = 80px ]] ](http://jetstrap.com/) <br>   [Jetstrap](http://jetstrap.com/) |
-[ [[   | height = 80px ]] ](https://codiqa.com/) <br>   [Codiqa](https://codiqa.com/) |
+[ [[ http://www.compileonline.com/images/col.png ]] ](http://compileonline.com/) <br>   [Compileonline](http://compileonline.com/) |
+[ [[ http://codassium.com/assets/logo_web-d632703c49d48a5d74fe0c6a762cd739.png ]] ](http://codassium.com/) <br>   [Codassium](http://codassium.com/) |
+[RealOJ](http://www.realoj.com/) |
+[ [[ https://madeye.io/static/images/command.png | height = 80px ]] ](http://madeye.io/) <br>   [MadEye](http://madeye.io/) |
+[ [[ https://s3.amazonaws.com/jetstrap-site/images/website/index/what_icon.png | height = 80px ]] ](http://jetstrap.com/) <br>   [Jetstrap](http://jetstrap.com/) |
+[Codiqa](https://codiqa.com/) |
 [ [[ http://joshnuss.github.io/mruby-web-irb/images/favicon.png | height = 80px ]] ](http://joshnuss.github.io/mruby-web-irb/) <br>   [Mruby-web-irb](http://joshnuss.github.io/mruby-web-irb/) |
-[ [[   | height = 80px ]] ](http://docscamp.com/) <br>   [DocsCamp](http://docscamp.com/) |
-[ [[   | height = 80px ]] ](http://runnable.com/) <br>   [Runnable](http://runnable.com/) |
+[DocsCamp](http://docscamp.com/) |
+[ [[  | height = 80px ]] ](http://runnable.com/) <br>   [Runnable](http://runnable.com/) |
 [ [[ http://multiplay.io/images/logo.png | height = 80px ]] ](http://multiplay.io/) <br>   [MultiPlay.io](http://multiplay.io/) |
-[ [[   | height = 80px ]] ](https://chocolatejs.org/) <br>   [Chocolatejs](https://chocolatejs.org/) |
-[ [[   | height = 80px ]] ](http://www.divshot.com/) <br>   [Divshot](http://www.divshot.com/) |
+[ [[  | height = 80px ]] ](https://chocolatejs.org/) <br>   [Chocolatejs](https://chocolatejs.org/) |
+[ [[  | height = 80px ]] ](http://www.divshot.com/) <br>   [Divshot](http://www.divshot.com/) |
 [ [[ https://www.decor-tab-creator.com/_files/decor_logo_white_new.png | height = 80px ]] ](https://www.decor-tab-creator.com/) <br>   [Decor](https://www.decor-tab-creator.com/) |
-[ [[   | height = 80px ]] ](http://slimtext.org/) <br>   [Slim Text](http://slimtext.org/) |
-[ [[   | height = 80px ]] ](http://www.debuggex.com/) <br>   [Debuggex](http://www.debuggex.com/) |
+[ [[  | height = 80px ]] ](http://slimtext.org/) <br>   [Slim Text](http://slimtext.org/) |
+[ [[  | height = 80px ]] ](http://www.debuggex.com/) <br>   [Debuggex](http://www.debuggex.com/) |
 [ [[ http://codebender.cc/images/codebender-transparent.png | height = 80px ]] ](http://codebender.cc/) <br>   [Codebender](http://codebender.cc/) |
-[ [[   | height = 80px ]] ](http://www.boottheme.com/) <br>   [BootTheme](http://www.boottheme.com/) |
+[ [[  | height = 80px ]] ](http://www.boottheme.com/) <br>   [BootTheme](http://www.boottheme.com/) |
 [ [[ http://pagesofinterest.net/images/projects/aceview.png | height = 80px ]] ](https://github.com/faceleg/ACEView) <br>   [ACEView](https://github.com/faceleg/ACEView) |
 [ [[ http://pagesofinterest.net/images/products/code-complete-140.png | height = 80px ]] ](http://pagesofinterest.net/shop/code-complete) <br>   [Code Complete](http://pagesofinterest.net/shop/code-complete) |
-[ [[   | height = 80px ]] ](https://www.sharelatex.com/) <br>   [ShareLaTeX](https://www.sharelatex.com/) |
+[ [[  | height = 80px ]] ](https://www.sharelatex.com/) <br>   [ShareLaTeX](https://www.sharelatex.com/) |
 [ [[ http://approximatrix.com/products/simplytext/logo-320x320.png | height = 80px ]] ](http://approximatrix.com/products/simplytext) <br>   [Simply Text](http://approximatrix.com/products/simplytext) |
-[ [[   | height = 80px ]] ](http://orbit.bonsaijs.org/) <br>   [BonsaiJS playground](http://orbit.bonsaijs.org/) |
+[ [[  | height = 80px ]] ](http://orbit.bonsaijs.org/) <br>   [BonsaiJS playground](http://orbit.bonsaijs.org/) |
 [ [[ http://www.pixeljet.net/images/logo.png | height = 80px ]] ](http://www.pixeljet.net/index.html) <br>   [pixelJET](http://www.pixeljet.net/index.html) |
-[ [[   | height = 80px ]] ](http://www.edicy.com/blog/new-code-editor-for-creating-unique-website-designs) <br>   [Edicy](http://www.edicy.com/blog/new-code-editor-for-creating-unique-website-designs) |
+[ [[  | height = 80px ]] ](http://www.edicy.com/blog/new-code-editor-for-creating-unique-website-designs) <br>   [Edicy](http://www.edicy.com/blog/new-code-editor-for-creating-unique-website-designs) |
 [ [[ http://www.gamedevhelper.com/images/header/logo.png | height = 80px ]] ](http://www.gamedevhelper.com/) <br>   [CodeHelper](http://www.gamedevhelper.com/) |
-[ [[   | height = 80px ]] ](http://www.evaluzio.net/editor) <br>   [Evaluzio](http://www.evaluzio.net/editor) |
-[ [[   | height = 80px ]] ](http://dillinger.io/) <br>   [Dillinger](http://dillinger.io/) |
+[ [[  | height = 80px ]] ](http://www.evaluzio.net/editor) <br>   [Evaluzio](http://www.evaluzio.net/editor) |
+[ [[  | height = 80px ]] ](http://dillinger.io/) <br>   [Dillinger](http://dillinger.io/) |
 [ [[ http://phpassist.com/images/logo-large.png | height = 80px ]] ](http://phpassist.com/f8456) <br>   [PHP Assist](http://phpassist.com/f8456) |
 [ [[ http://textor.houfeng.net/images/textor.png | height = 80px ]] ](http://textor.houfeng.net/) <br>   [Textor](http://textor.houfeng.net/) |
 [ [[ http://googledrive.com/host/0B3cR-oSmQsB5aUhWQ2N4RDNmYzA/h/img/icon-128.png | height = 80px ]] ](https://drivenotepad.appspot.com/support) <br>   [Drive Notepad](https://drivenotepad.appspot.com/support) |
